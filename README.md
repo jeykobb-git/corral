@@ -12,6 +12,7 @@ Este repositorio concentra la documentación de producto, procesos, reglas de ne
 2. Usa la [plantilla de documento](docs/plantillas/plantilla-documento.md) como punto de partida.
 3. Consulta el [Documento 03: Gestión ganadera y ficha integral del animal](docs/03-gestion-ganadera-y-ficha-integral-del-animal.md), primera especificación funcional desarrollada bajo ese estándar.
 4. Revisa el [índice de documentación](docs/README.md) para conocer el contenido y el estado de cada documento.
+5. Para solicitar trabajo a un agente, comparte el [contexto del proyecto y la guía de prompts](docs/15-contexto-y-guia-de-prompts-para-agentes.md) junto con un prompt específico y los documentos fuente pertinentes.
 
 ## Principios del proyecto
 

@@ -8,6 +8,7 @@ Este índice permite localizar la documentación oficial del proyecto Corral y c
 |---|---|---|---|
 | COR-DOC-000 | Estándar documental | Vigente | [00-estandar-documental.md](00-estandar-documental.md) |
 | COR-TPL-001 | Plantilla general | Vigente | [plantillas/plantilla-documento.md](plantillas/plantilla-documento.md) |
+| COR-DOC-015 | Contexto del proyecto y guía de prompts para agentes | Borrador 0.2.0 | [15-contexto-y-guia-de-prompts-para-agentes.md](15-contexto-y-guia-de-prompts-para-agentes.md) |
 
 ## Producto y operación
 
